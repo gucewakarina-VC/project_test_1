@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Портфолио AI-проектов — лендинги, боты, калькуляторы и автоматизация">
+  <title>Я и мои AI-проекты</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">Я и мои AI-проекты</a>
+      <nav class="nav">
+        <a href="#about" class="nav__link">Обо мне</a>
+        <a href="#skills" class="nav__link">Навыки</a>
+        <a href="#contact" class="nav__link">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="container hero__inner">
+        <h1 class="hero__title">Я создаю AI-решения для бизнеса</h1>
+        <p class="hero__subtitle">Лендинги, боты, калькуляторы и автоматизация процессов</p>
+        <div class="hero__actions">
+          <a href="#projects" class="btn btn--primary">Посмотреть проекты</a>
+          <a href="#contact" class="btn btn--secondary">Связаться</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container">
+        <h2 class="section__title">Обо мне</h2>
+        <p class="about__text">
+          Я изучаю AI-разработку и создаю практические решения для бизнеса:
+          сайты, боты, калькуляторы и AI-инструменты.
+        </p>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills">
+      <div class="container">
+        <h2 class="section__title">Навыки</h2>
+        <ul class="skills__list">
+          <li class="skills__item">HTML</li>
+          <li class="skills__item">CSS</li>
+          <li class="skills__item">JavaScript</li>
+          <li class="skills__item">Cursor</li>
+          <li class="skills__item">GitHub</li>
+          <li class="skills__item">AI-инструменты</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container">
+        <h2 class="section__title">Контакты</h2>
+        <div class="contact__inner">
+          <a href="https://t.me/" class="btn btn--telegram" target="_blank" rel="noopener noreferrer">
+            <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/>
+            </svg>
+            Написать в Telegram
+          </a>
+          <form class="contact__form" id="contact-form">
+            <div class="form__group">
+              <label for="name" class="form__label">Имя</label>
+              <input type="text" id="name" name="name" class="form__input" placeholder="Ваше имя" required>
+            </div>
+            <div class="form__group">
+              <label for="message" class="form__label">Сообщение</label>
+              <textarea id="message" name="message" class="form__textarea" rows="4" placeholder="Ваше сообщение" required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary">Отправить</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__text">&copy; 2026 — Я и мои AI-проекты</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
