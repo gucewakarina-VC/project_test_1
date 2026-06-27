@@ -6,6 +6,7 @@
   <meta name="description" content="Портфолио AI-проектов — лендинги, боты, калькуляторы и автоматизация">
   <title>Я и мои AI-проекты</title>
   <link rel="stylesheet" href="styles.css">
+  <noscript><style>.reveal,.project-card{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
   <header class="header">
@@ -16,6 +17,15 @@
         <a href="#projects" class="nav__link">Проекты</a>
         <a href="#skills" class="nav__link">Навыки</a>
         <a href="#contact" class="nav__link">Контакты</a>
+        <button class="theme-toggle" id="theme-toggle" aria-label="Переключить тему">
+          <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"/>
+            <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+          </svg>
+          <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
       </nav>
     </div>
   </header>
@@ -32,7 +42,7 @@
       </div>
     </section>
 
-    <section class="section about" id="about">
+    <section class="section about reveal" id="about">
       <div class="container">
         <h2 class="section__title">Обо мне</h2>
         <p class="about__text">
@@ -42,7 +52,7 @@
       </div>
     </section>
 
-    <section class="section projects" id="projects">
+    <section class="section projects reveal" id="projects">
       <div class="container">
         <h2 class="section__title">Мои проекты</h2>
         <div class="projects__grid">
@@ -83,7 +93,7 @@
       </div>
     </section>
 
-    <section class="section skills" id="skills">
+    <section class="section skills reveal" id="skills">
       <div class="container">
         <h2 class="section__title">Навыки</h2>
         <ul class="skills__list">
@@ -97,7 +107,7 @@
       </div>
     </section>
 
-    <section class="section contact" id="contact">
+    <section class="section contact reveal" id="contact">
       <div class="container">
         <h2 class="section__title">Контакты</h2>
         <div class="contact__inner">
@@ -107,7 +117,7 @@
             </svg>
             Написать в Telegram
           </a>
-          <form class="contact__form" id="contact-form">
+          <form class="contact__form" id="contact-form" novalidate>
             <div class="form__group">
               <label for="name" class="form__label">Имя</label>
               <input type="text" id="name" name="name" class="form__input" placeholder="Ваше имя" required>
@@ -117,6 +127,7 @@
               <textarea id="message" name="message" class="form__textarea" rows="4" placeholder="Ваше сообщение" required></textarea>
             </div>
             <button type="submit" class="btn btn--primary">Отправить</button>
+            <p class="form__feedback" id="form-feedback" role="status"></p>
           </form>
         </div>
       </div>
