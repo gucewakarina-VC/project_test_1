@@ -27,12 +27,12 @@
   document.querySelectorAll('a[href^="#"]').forEach(function (link) {
     link.addEventListener('click', function (e) {
       var targetId = this.getAttribute('href');
-      if (targetId === '#') return;
+      if (!targetId || targetId === '#') return;
 
       var target = document.querySelector(targetId);
       if (target) {
         e.preventDefault();
-        target.scrollIntoView({ behavior: 'smooth' });
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }
     });
   });
@@ -50,7 +50,7 @@
           }
         });
       },
-      { threshold: 0.15, rootMargin: '0px 0px -40px 0px' }
+      { threshold: 0.12, rootMargin: '0px 0px -36px 0px' }
     );
 
     revealElements.forEach(function (el) {
@@ -66,7 +66,7 @@
   var contactForm = document.getElementById('contact-form');
   var formFeedback = document.getElementById('form-feedback');
 
-  if (contactForm) {
+  if (contactForm && formFeedback) {
     contactForm.addEventListener('submit', function (e) {
       e.preventDefault();
 
@@ -81,7 +81,7 @@
         return;
       }
 
-      formFeedback.textContent = 'Спасибо, ' + name + '! Сообщение отправлено.';
+      formFeedback.textContent = 'Спасибо, ' + name + '! Сообщение принято. Скоро свяжусь с вами.';
       formFeedback.classList.add('form__feedback--success');
       contactForm.reset();
 
